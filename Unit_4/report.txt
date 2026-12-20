@@ -1,0 +1,18 @@
+
+========== SERVER LOG REPORT ==========
+
+Total Lines: 20
+Total Words: 112
+Total Characters: 873
+
+Severity Report:
+INFO: 11
+WARNING: 4
+ERROR: 5
+
+Top 5 Frequent Words:
+2026-12-20: 20
+info: 11
+error: 6
+server: 4
+warning: 4
